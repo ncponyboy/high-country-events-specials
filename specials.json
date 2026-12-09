@@ -1,21 +1,6 @@
 {
   "specials": [
     {
-      "id": "special_1796170030230",
-      "title": "Red Dog Bar & Bistro Piney Creek Specials",
-      "description": "Appetizer / Salad / Soup\n\nSpicy Italian Sausage Dip ... Creamy, cheesy, and loaded with spicy sausage, three kinds of cheese, and tangy pepperoncini's, served with fresh fried tortilla chips ...13\n\nRoasted Beet Salad - Roasted beets, creamy goat cheese, crunchy candied walnuts, drizzled with tangy Balsamic vinaigrette ... 12\nAdd a protein! Chicken... 7 Shrimp... 8 Salmon ... 12 Tofu... 5\n\nZuppa Toscana Soup - A hearty, creamy soup of spicy Italian sausage, kale, and potatoes... cup 6 ... bowl 8\n\nEntrées\nSouthern Fried Seafood Platter - Catfish fillet, shrimp, oysters, calamari, French fries, hushpuppies, tartar and cocktail sauce ... 35\n\nBourbon Glazed Tuna - Ahi tuna, quick pan seared drizzled with bourbon sauce. Served with garlic mashed potatoes and broccolini ... 28\n\nDessert\nApple Yum Yum Cake - Moist and delicious chunks of apple and chopped walnuts ... 10\n\nLUNCH SPECIAL: Friday, Saturday, Sunday 11 AM-3 PM\nOpen Faced Roast Beef Sandwich - Hot roast beef in housemade gravy piled on top of toasted garlic sourdough bread and served with garlic mashed potatoes and green beans ... 16\n",
-      "start_date": "2026-12-02",
-      "end_date": "2026-12-06",
-      "restaurant_name": "Reddog Piney Creek",
-      "restaurant_address": "9531 NC Highway 93, Piney Creek, NC 28663",
-      "restaurant_phone": "(336) 359-8000",
-      "restaurant_website": "https://www.reddognc.com/piney-creek-location.php",
-      "restaurant_hours": "Wed & Thu 4–9pm · Fri 11am–9pm · Sun 11am–3pm",
-      "image_url": "",
-      "priority": 1,
-      "created_at": "2026-12-02T00:07:10.231Z"
-    },
-    {
       "id": "special_1796781935531",
       "title": "Red Dog Bar & Bistro Piney Creek Specials",
       "description": "Appetizer / Salad / Soup\n\nHot Crab Dip - Savory appetizer featuring sweet crab meat folded into a creamy cream cheese base, baked until hot, bubbly, and lightly browned ... 15\n\nRoasted Beet Salad - Roasted beets, creamy goat cheese, crunchy candied walnuts, drizzled with tangy Balsamic vinaigrette ... 12\nAdd a protein! Chicken ... 7 Shrimp ... 8 Salmon ... 12 Tofu... 5\n\nRibeye Chili - Loaded with tender bites of ribeye, beans and tomatoes in a deep, rich sauce ... 6 cup ... 8 bowl\n\nEntrées\nPork Ribeye with Cranberry Jalapeño Relish - Tender pork ribeye, seared and topped with our cranberry jalapeño relish drizzled with honey. Served with garlic mashed potatoes and carrots and jalapeños ... 28\n\nBourbon Glazed Tuna - Ahi tuna, quick pan seared drizzled with bourbon sauce. Served with garlic mashed potatoes and broccolini ... 28\n\nDessert\nApple Cake - Moist and delicious chunks of apple and chopped walnuts ... 10\n\nLUNCH SPECIAL: Friday, Saturday, Sunday 11 AM-3 PM\nOpen Faced Roast Beef Sandwich - Hot roast beef in housemade gravy piled on top of toasted garlic sourdough bread and served with garlic mashed potatoes and green beans ... ",
@@ -31,5 +16,5 @@
       "created_at": "2026-12-09T02:05:35.531Z"
     }
   ],
-  "last_updated": "2026-12-09T02:05:35.532Z"
+  "last_updated": "2026-12-09T02:05:44.671Z"
 }
